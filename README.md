@@ -11,17 +11,6 @@ To use the Wordle Solver, follow these steps:
 3. Build the solution to ensure all dependencies are resolved.
 4. Run the application, and the main form of the Wordle Solver will appear.
 
-## Dependencies
-
-The Wordle Solver uses the following .NET namespaces:
-
-- `System.DirectoryServices.ActiveDirectory`: Used to perform operations on the Active Directory service.
-- `System.Net.NetworkInformation`: Provides access to network information and utilities.
-- `System.Text`: Used for character encoding and string manipulation.
-- `System.Text.RegularExpressions`: Allows the use of regular expressions for text processing.
-- `System.Windows.Forms`: Provides access to Windows Forms components and functionality.
-- `System.Collections.Generic`: Contains generic collection classes.
-
 ## Functionality
 
 The main features of the Wordle Solver are as follows:
@@ -37,13 +26,13 @@ The main features of the Wordle Solver are as follows:
 
 4. **Finding Matching Words**: When the user clicks the "Find Words" button, the Wordle Solver searches for words in the loaded word list that match the input conditions specified by the colored positions.
 
-5. **Conflict Handling**: The application checks for conflicts between colored positions. If a conflict is found (e.g., a letter is placed in multiple colors), an error message is displayed.
+5. **Conflict Handling**: The application reports a conflict when the same letter is entered as both green and yellow in the same position. A grey letter that is also green or yellow is not a conflict: it means the word contains that letter only as many times as it is marked green or yellow.
 
 6. **Clear Input and Output**: The user can click the "Clear" button to reset the input and output fields.
 
 ## Usage
 
-1. **Input Configuration**: Enter the letters of the target word in the respective colored textboxes. Use "#" for empty or unknown letters. Only letters are allowed in the green and yellow textboxes, and only letters are allowed in the grey textbox. Conflicting letters between green, yellow, and grey textboxes will be detected and reported.
+1. **Input Configuration**: Enter the letters of the target word in the respective colored textboxes. Leave a box empty for an unknown letter. Only letters are allowed.
 
 2. **Find Matching Words**: Click the "Find Words" button to find words in the word list that match the input conditions.
 

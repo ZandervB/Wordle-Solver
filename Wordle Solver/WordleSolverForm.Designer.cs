@@ -46,6 +46,7 @@
             lCount = new Label();
             btnClear = new Button();
             outputText = new RichTextBox();
+            lSuggestion = new Label();
             SuspendLayout();
             // 
             // green1
@@ -291,12 +292,22 @@
             outputText.TabIndex = 18;
             outputText.Text = "";
             outputText.Visible = false;
-            // 
+            //
+            // lSuggestion
+            //
+            lSuggestion.AutoSize = true;
+            lSuggestion.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            lSuggestion.Location = new Point(33, 395);
+            lSuggestion.Name = "lSuggestion";
+            lSuggestion.Size = new Size(0, 21);
+            lSuggestion.TabIndex = 19;
+            //
             // WordleSolverForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(794, 450);
+            Controls.Add(lSuggestion);
             Controls.Add(outputText);
             Controls.Add(btnClear);
             Controls.Add(lCount);
@@ -342,5 +353,6 @@
         private Label lCount;
         private Button btnClear;
         private RichTextBox outputText;
+        private Label lSuggestion;
     }
 }
