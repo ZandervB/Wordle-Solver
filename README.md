@@ -11,7 +11,7 @@ To use the Wordle Solver, follow these steps:
 3. Build the solution to ensure all dependencies are resolved.
 4. Run the application, and the main form of the Wordle Solver will appear.
 
-## Functionality
+## Features
 
 The main features of the Wordle Solver are as follows:
 
