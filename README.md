@@ -2,7 +2,7 @@
 
 This is a C# Windows Forms application that helps solve the Wordle game by finding possible words based on user input. The Wordle game involves guessing a five-letter word within a limited number of attempts.
 
-## Getting Started
+## Getting started
 
 To use the Wordle Solver, follow these steps:
 
